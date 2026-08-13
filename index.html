@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio de Métodos JavaScript</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">Proyecto práctico</p>
+      <h1>Laboratorio de Métodos JavaScript</h1>
+      <p class="hero-text">
+        Proyecto interactivo para practicar los 10 ejercicios con
+        <code>includes()</code>, <code>some()</code>, <code>find()</code>,
+        <code>slice()</code>, <code>trim()</code>, <code>replace()</code>,
+        <code>parseInt()</code>, <code>parseFloat()</code>, <code>split()</code>,
+        <code>repeat()</code> y <code>toString()</code>.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-heading">
+      <p class="eyebrow">Parte A</p>
+      <h2>Ejercicios con apoyo de IA</h2>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-1">
+      <div class="card-head">
+        <div>
+          <span class="number">1</span>
+          <h2>Validar inventario</h2>
+        </div>
+        <span class="methods">includes() · some()</span>
+      </div>
+
+      <details>
+        <summary>Ver prompt utilizado</summary>
+        <p>
+          Escribe una función JavaScript llamada <code>validarInventario(productos)</code>
+          que reciba un arreglo de nombres de productos y devuelva true si la lista incluye
+          el producto "agotado" o si alguno de los nombres tiene más de 15 caracteres.
+          Debes utilizar obligatoriamente includes() y some().
+        </p>
+      </details>
+
+      <label for="inventario">Productos separados por comas</label>
+      <input id="inventario" type="text" value="arroz,frijoles,agotado">
+      <button id="btn-inventario" type="button">Validar inventario</button>
+      <output id="resultado-inventario" class="result" aria-live="polite"></output>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-2">
+      <div class="card-head">
+        <div>
+          <span class="number">2</span>
+          <h2>Buscar usuario mayor de edad</h2>
+        </div>
+        <span class="methods">find() · slice()</span>
+      </div>
+
+      <details>
+        <summary>Ver código con errores original</summary>
+        <pre><code>const mayorEdad = usuarios.find(usuario =&gt; usuario.edad &gt;= 18;
+const primerosTres = usuarios.slice(0, 3);
+
+console.log(mayorEdad.nombre);
+console.log(primerosTres;</code></pre>
+      </details>
+
+      <button id="btn-usuarios" type="button">Ejecutar corrección</button>
+      <output id="resultado-usuarios" class="result result-block" aria-live="polite"></output>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-3">
+      <div class="card-head">
+        <div>
+          <span class="number">3</span>
+          <h2>Normalizar texto</h2>
+        </div>
+        <span class="methods">trim() · replace()</span>
+      </div>
+
+      <label for="texto-normalizar">Texto</label>
+      <input id="texto-normalizar" type="text" value=" Hola, MUNDO!! ">
+      <button id="btn-normalizar" type="button">Comparar soluciones</button>
+
+      <div class="two-columns">
+        <div>
+          <h3>Solución 1</h3>
+          <output id="resultado-normalizar-1" class="result" aria-live="polite"></output>
+        </div>
+        <div>
+          <h3>Solución 2</h3>
+          <output id="resultado-normalizar-2" class="result" aria-live="polite"></output>
+        </div>
+      </div>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-4">
+      <div class="card-head">
+        <div>
+          <span class="number">4</span>
+          <h2>Casos de prueba numéricos</h2>
+        </div>
+        <span class="methods">parseInt() · parseFloat()</span>
+      </div>
+
+      <button id="btn-pruebas-numericas" type="button">Ejecutar 8 casos</button>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Caso</th>
+              <th>Código</th>
+              <th>Predicción</th>
+              <th>Resultado real</th>
+              <th>¿Coincide?</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-pruebas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-5">
+      <div class="card-head">
+        <div>
+          <span class="number">5</span>
+          <h2>Generar factura</h2>
+        </div>
+        <span class="methods">split() · repeat()</span>
+      </div>
+
+      <label for="productos-factura">Productos separados por comas</label>
+      <input id="productos-factura" type="text" value="Arroz,Leche,Pan">
+      <button id="btn-factura" type="button">Crear factura</button>
+      <pre id="resultado-factura" class="result code-result" aria-live="polite"></pre>
+    </section>
+
+    <section class="section-heading">
+      <p class="eyebrow">Parte B</p>
+      <h2>Resolución manual</h2>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-6">
+      <div class="card-head">
+        <div>
+          <span class="number">6</span>
+          <h2>Contar palabras</h2>
+        </div>
+        <span class="methods">trim() · split()</span>
+      </div>
+
+      <label for="frase-palabras">Frase</label>
+      <input id="frase-palabras" type="text" value=" el sol brilla hoy ">
+      <button id="btn-palabras" type="button">Contar palabras</button>
+      <output id="resultado-palabras" class="result" aria-live="polite"></output>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-7">
+      <div class="card-head">
+        <div>
+          <span class="number">7</span>
+          <h2>Buscar el primer aprobado</h2>
+        </div>
+        <span class="methods">find()</span>
+      </div>
+
+      <p>Notas: <code>[3, 5, 4, 8, 6]</code></p>
+      <button id="btn-aprobado" type="button">Buscar primera nota ≥ 6</button>
+      <output id="resultado-aprobado" class="result" aria-live="polite"></output>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-8">
+      <div class="card-head">
+        <div>
+          <span class="number">8</span>
+          <h2>Validar contraseña</h2>
+        </div>
+        <span class="methods">includes() · some()</span>
+      </div>
+
+      <label for="clave">Contraseña</label>
+      <input id="clave" type="text" value="casa#4">
+      <button id="btn-clave" type="button">Validar contraseña</button>
+      <output id="resultado-clave" class="result" aria-live="polite"></output>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-9">
+      <div class="card-head">
+        <div>
+          <span class="number">9</span>
+          <h2>Extraer y formatear fecha</h2>
+        </div>
+        <span class="methods">slice() · replace()</span>
+      </div>
+
+      <label for="fecha">Fecha YYYY-MM-DD</label>
+      <input id="fecha" type="text" value="2025-07-24">
+      <button id="btn-fecha" type="button">Procesar fecha</button>
+      <output id="resultado-fecha" class="result result-block" aria-live="polite"></output>
+    </section>
+
+    <section class="exercise-card" id="ejercicio-10">
+      <div class="card-head">
+        <div>
+          <span class="number">10</span>
+          <h2>Convertir y sumar cantidades</h2>
+        </div>
+        <span class="methods">parseInt() · parseFloat() · toString()</span>
+      </div>
+
+      <div class="two-columns">
+        <div>
+          <label for="unidades">Unidades</label>
+          <input id="unidades" type="text" value="15 unidades">
+        </div>
+        <div>
+          <label for="peso">Peso</label>
+          <input id="peso" type="text" value="3.50 kg">
+        </div>
+      </div>
+
+      <button id="btn-suma" type="button">Convertir y sumar</button>
+      <output id="resultado-suma" class="result" aria-live="polite"></output>
+    </section>
+  </main>
+
+  <dialog id="editor-codigo" class="code-dialog" aria-labelledby="editor-titulo">
+    <form method="dialog" class="dialog-panel">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow">Editor del ejercicio</p>
+          <h2 id="editor-titulo">Código</h2>
+        </div>
+        <button class="icon-button" value="cancel" aria-label="Cerrar editor">×</button>
+      </div>
+
+      <label for="codigo-ejercicio">Código JavaScript</label>
+      <textarea id="codigo-ejercicio" spellcheck="false"></textarea>
+      <p id="estado-codigo" class="code-status" aria-live="polite"></p>
+
+      <div class="dialog-actions">
+        <button id="btn-eliminar-codigo" class="danger-button" type="button">Eliminar código</button>
+        <button id="btn-restaurar-codigo" class="secondary-button" type="button">Restaurar original</button>
+        <button class="secondary-button" value="cancel">Cancelar</button>
+        <button id="btn-guardar-codigo" type="button">Guardar cambios</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
